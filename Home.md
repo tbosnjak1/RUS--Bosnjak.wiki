@@ -1,10 +1,8 @@
 # Razvoj ugradbenih sustava ak.god 2025./2026.
 ## Tehničko veleučilište u Zagrebu
 
-Dobrodošli na wiki projekta!
-
 ## Naziv projekta
-**PuffRacer – Spirometar za kontrolu trkačeg auta**
+**PuffRacer – Spirometar za kontrolu trkaćeg auta**
 
 **Tim: BVB**
 
